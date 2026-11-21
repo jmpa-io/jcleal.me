@@ -1,2 +1,4 @@
 {{ $content := readFile (.Get 0) }}
+{{/* The resume page template renders its own "Jordan Cleal." heading with the PDF button; the same H1 in resume/data.md is for the PDF only. */}}
+{{ $content = replaceRE `^# Jordan Cleal\.\r?\n` "" $content }}
 {{ $content | markdownify }}
