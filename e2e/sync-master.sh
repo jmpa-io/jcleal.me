@@ -5,7 +5,7 @@
 # Masters: static/js/palette.js (palette.js location differs per repo, see PALETTE below),
 #          e2e/playwright.config.ts, e2e/helpers/palette-helpers.ts, e2e/server.mjs, e2e/modal.spec.ts.
 # Per-repo (never mirrored): e2e/site.ts and the *.spec.ts files. The CRT files (public/crt.{js,css}) are owned by
-# portfolio.jcleal.me only (jmpa.io no longer has a CRT), so they are not mirrored.
+# desktop.jmpa.io only (jmpa.io no longer has a CRT), so they are not mirrored.
 set -euo pipefail
 unset CDPATH
 
@@ -17,11 +17,11 @@ suffix=""
 case "$(basename "$here")" in *-audit) suffix="-audit" ;; esac
 
 # repo -> where its palette.js mirror lives (a function, not declare -A, so it runs on macOS bash 3.2)
-REPOS="art.jmpa.io jmpa.io portfolio.jcleal.me startpage.jcleal.me"
+REPOS="art.jmpa.io jmpa.io desktop.jmpa.io startpage.jcleal.me"
 palette_path() {
   case "$1" in
     art.jmpa.io|jmpa.io) echo static/js/palette.js ;;
-    portfolio.jcleal.me) echo public/palette.js ;;
+    desktop.jmpa.io) echo public/palette.js ;;
     startpage.jcleal.me) echo src/js/palette.js ;;
   esac
 }
