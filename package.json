@@ -7,7 +7,7 @@
     "test": "NODE_OPTIONS=--no-experimental-webstorage vitest run"
   },
   "devDependencies": {
-    "vitest": "^2.1.9",
-    "jsdom": "^31.0.0"
+    "jsdom": "^31.0.0",
+    "vitest": "^5.1.2"
   }
 }
